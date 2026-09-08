@@ -6,6 +6,8 @@
 
 **Async Subdomain Enumerator & DNS Bruteforcer** — Fast, multi-threaded subdomain discovery with passive and active enumeration.
 
+> **Also in redx.** This tool has been ported into [redx](https://github.com/redX000/redx) — a local security toolkit with a web UI — as its **Subdomain Enumerator** module.
+
 ## 🔥 Features
 
 - 🚀 **Multi-threaded DNS bruteforce** — 50+ concurrent threads for fast enumeration
