@@ -6,7 +6,7 @@
 
 **Async Subdomain Enumerator & DNS Bruteforcer** — Fast, multi-threaded subdomain discovery with passive and active enumeration.
 
-> **Also in redx.** This tool has been ported into [redx](https://github.com/redX000/redx) — a local security toolkit with a web UI — as its **Subdomain Enumerator** module.
+> **Also in redx.** This tool has been ported into **redx** (private repository, in development) — a local security toolkit with a web UI — as its **Subdomain Enumerator** module.
 
 ## 🔥 Features
 
@@ -20,15 +20,17 @@
 
 ## 🚀 Installation
 
-\`\`\`bash
+```bash
 git clone https://github.com/redX000/SubHunter.git
 cd SubHunter
 pip install -e .
-\`\`\`
+```
 
 ## 📖 Usage
 
-\`\`\`bash
+> `example.com` is reserved for documentation (RFC 2606). Replace it with a domain you are authorised to test.
+
+```bash
 # Basic enumeration
 subhunter example.com
 
@@ -44,11 +46,11 @@ subhunter example.com --json
 # Save results
 subhunter example.com -o results.json
 subhunter example.com -o subdomains.txt
-\`\`\`
+```
 
 ## 📸 Preview
 
-\`\`\`
+```
   🔍 SubHunter — Async Subdomain Enumerator
 
   Target: example.com
@@ -68,7 +70,7 @@ subhunter example.com -o subdomains.txt
   blog.example.com                         93.184.216.34      bruteforce
   mail.example.com                         93.184.216.40      passive
   www.example.com                          93.184.216.34      bruteforce
-\`\`\`
+```
 
 ## 🧠 Enumeration Methods
 
@@ -78,9 +80,21 @@ subhunter example.com -o subdomains.txt
 | crt.sh | Certificate Transparency log mining |
 | CNAME Detection | Identify dangling CNAMEs for takeover |
 
-## ⚠️ Disclaimer
+## ⚖️ Responsible use
 
-This tool is for **authorized security testing and educational purposes only**. Always obtain proper authorization before scanning any domain. The author is not responsible for any misuse.
+This is an **independent learning project** for authorised security testing, education and defensive research.
+
+- **What it does:** it performs DNS queries and certificate-transparency lookups for a domain.
+- Use it **only** on systems, networks, domains or data that you own or have **explicit written permission** to test.
+- Unauthorised access to or interference with computer systems is a criminal offence — in the UK under the **Computer Misuse Act 1990**, and under equivalent laws elsewhere.
+- Examples in this README use local lab addresses or documentation-reserved names; replace them only with targets that are in scope for you.
+- Provided "as is", without warranty (see LICENSE). The author accepts no responsibility for misuse.
+
+## 🧪 Project status
+
+- Learning project, not a production security product; results need manual verification.
+- No automated test suite yet.
+- Independent work — not part of assessed university coursework.
 
 ## 📄 License
 

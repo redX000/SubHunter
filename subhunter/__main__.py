@@ -21,6 +21,11 @@ BANNER = """\033[94m
 
 
 def main():
+    # Windows consoles using a legacy code page cannot print the emoji in the help/banner text;
+    # replace unprintable characters instead of crashing (fix 2026-12).
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(errors="replace")
     parser = argparse.ArgumentParser(
         prog='subhunter',
         description='🔍 SubHunter — Async Subdomain Enumerator'
